@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
 
 html {
-    font-size: 62, 5%;
+    font-size: 62.5%;
 }
 
 body {
@@ -20,9 +20,9 @@ header {
 .logo-header {
     text-transform: capitalize;
     color: #ffffff;
-    font-size: 1.8rem;
+    font-size: 5rem;
     margin: 0;
-    padding-left: 11rem;
+    padding-left: 15rem;
 }
 
 .nav-header {
@@ -35,6 +35,7 @@ header {
 
 .item-nav {
     text-transform: uppercase;
+    font-size:1.6rem;
 }
 
 .item-nav a {
@@ -53,11 +54,14 @@ header {
 .second-page {
     min-height: 90vh;
     width: 100%;
+    background-color: #f8f8f8;
+    padding: 6rem 0;
+
 }
 
 .text-container {
     min-height: 40vh;
-    width: 60%;
+    width: 70%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -66,37 +70,111 @@ header {
     flex-wrap: nowrap;
 }
 
-.title-description{
-    font-size: 2rem;
-    
+.title-description {
+    font-size: 3.5rem;
+    margin-bottom:7rem;
 }
 
-.descrition{
+.description {
+    width: 100%;
+    font-size: 1.6rem;
+    margin-bottom:11rem;
 
 }
 
-.cards-container ul{
+.cards-container ul {
+    width: 120%;
     display: flex;
     flex-direction: row;
-    gap: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
     list-style-type: none;
+    padding: 0;
 }
 
-.card-image{
-    background-image: url(imagens/modelo1.jpg);
-    min-height: 9rem;
-    min-width: 10rem;
-    background-repeat: no-repeat;
-}
-
-.card{
+.card {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    width: 230px;
+    text-align: center;
 }
 
-.title-card{
-    font-weight: 450;
-    text-transform: uppercase;
+.card-image {
+    background-image: url(imagens/modelo5.jpg);
+    min-height: 14rem;
+    min-width: 17rem;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
+
+.card-image2 {
+    background-image: url(imagens/modelo2.jpg);
+    min-height: 14rem;
+    min-width: 17rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card-image3 {
+    background-image: url(imagens/modelo4.jpg);
+    min-height: 14rem;
+    min-width: 17rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.title-card {
+    font-size: 1.8rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #162028;
+    margin: 1.2rem 0 0.5rem;
+}
+
+.description-card {
+    font-size: 1.5rem;
+    color: #425564;
+    margin-bottom: 1.5rem;
+}
+
+.third-page {
+    height: 100vh;
+    background-image: url(imagens/bg_detalhe.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.text-principal {
+    height: 100%;
+    margin: 0 0 0 16rem;
+    padding: 12rem 0 0 0;
+    color: #ffffff;
+   
+}
+
+.header-third-page{
+     font-size: 4rem;
+     margin: 0 0 1rem ;
+}
+
+.text{
+    margin-top: 3rem;
+    width: 60rem;
+    text-align: start;
+    line-height: 2.4rem;
+    font-size: 1.6rem;
+}
+
+footer{
+    display: flex;
+    color: #6f8597;
+    margin: 0;
+    height: 10vh;
+    background-color: #0b171f;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+    
